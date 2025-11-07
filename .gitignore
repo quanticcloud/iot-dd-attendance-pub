@@ -1,0 +1,15 @@
+.clangd
+**/.clangd
+
+.cproject
+**/.cproject
+
+**/.project
+.vscode/settings.json
+
+build/
+build/**
+managed_components/
+
+.idea
+.idea/**
